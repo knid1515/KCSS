@@ -21,7 +21,7 @@
 <header class="top"><div><h1 id="pageTitle">Cute Sign Studio</h1><small>ออกแบบป้าย • V1.5</small></div><div class="row"><button id="collapse" title="ย่อ/ขยายเมนู">☰</button><button id="themeToggle" title="สลับโหมดสี">☾</button></div></header>
 <section id="home">
 <div class="cover"><div><span class="badge">Krunid Studio</span><h1>ทำป้ายให้<br>น่ารัก อ่านง่าย</h1><p>ออกแบบป้ายหลายภาษา พร้อมแม่แบบ ข้อความ และช่องเขียนซ้ำ จัดทำงานพิมพ์ได้จากเบราว์เซอร์</p><button class="primary" data-go="builder">เริ่มออกแบบป้าย ➜</button> <button data-go="library">เลือกแม่แบบ</button></div><img id="coverImage" alt="ตัวอย่างป้ายสุดคิ้วท์ของครูนิด"></div>
-<div class="stats"><div class="stat"><strong>101</strong>แม่แบบพร้อมข้อความ</div><div class="stat"><strong>25</strong>หมวดหมู่</div><div class="stat"><strong>25+</strong>ภาษา</div><div class="stat"><strong id="projectCount">0</strong>โครงการที่บันทึก</div></div>
+<div class="stats"><div class="stat"><strong>103</strong>แม่แบบพร้อมข้อความ</div><div class="stat"><strong>25</strong>หมวดหมู่</div><div class="stat"><strong>25+</strong>ภาษา</div><div class="stat"><strong id="projectCount">0</strong>โครงการที่บันทึก</div></div>
 <div class="card"><h2>เริ่มต้นอย่างรวดเร็ว</h2><div id="featured" class="library-grid"></div></div></section>
 <section id="builder" hidden><div class="workspace">
 <div>
@@ -297,6 +297,26 @@ const CATEGORIES = [
                     "กรุณาติดต่อก่อนเข้าใช้บริการ",
                     ""
                 ]
+            },
+            {
+                "name": "ป้ายแขวนร้านเปิด 40 × 60 ซม.",
+                "lines": [
+                    "ยินดีต้อนรับ",
+                    "ร้านเปิด",
+                    "",
+                    "เชิญด้านในค่ะ"
+                ],
+                "preset": "hangingOpen"
+            },
+            {
+                "name": "ป้ายแขวนร้านปิด 40 × 60 ซม.",
+                "lines": [
+                    "ขออภัย",
+                    "ร้านปิด",
+                    "",
+                    "ขอบคุณค่ะ"
+                ],
+                "preset": "hangingClosed"
             }
         ]
     },
@@ -1115,7 +1135,7 @@ const LANGS = [["th","ไทย","🇹🇭"],["en","English","🇬🇧"],["my","
 const CHARACTERS = [["เด็กชาย Chibi","👦"],["เด็กหญิง Chibi","👧"],["คุณครู Chibi","👨‍🏫"],["เจ้าของร้าน","🧑‍💼"],["ตำรวจ","👮"],["รปภ.","💂"],["พยาบาล","👩‍⚕️"],["นักเรียน","🧑‍🎓"],["แพะน้อย","🐐"],["แมว","🐱"],["สุนัข","🐶"],["หมี","🐻"],["คาปิบารา","🐹"],["กระต่าย","🐰"],["เป็ด","🦆"],["แพนด้า","🐼"],["ช้าง","🐘"],["สิงโต","🦁"],["เสือ","🐯"],["จิ้งจอก","🦊"],["เพนกวิน","🐧"],["กบ","🐸"],["หมู","🐷"],["วัว","🐮"],["แกะ","🐑"],["ม้า","🐴"],["หนูแฮมสเตอร์","🐹"],["นกฮูก","🦉"],["หุ่นยนต์","🤖"],["ไม่มีตัวละคร",""]];
 const STYLES = ["Super Cute 3D Chibi","Kawaii Japanese","3D Art Toy","Pastel Cartoon","Clay Art","Watercolor","Minimal Cute","Luxury Cute","Sticker Design","Flat Cartoon","Retro Vintage","Neon 3D","Paper Cut","Anime","Doodle Art","Pixel Art","Soft Plush","Fairy Tale Cartoon","Comic Art","Hand Drawn"];
 const THEMES = [
-["พาสเทลหลากสี","#fff1d8","#b48ce0","#b52f58","#33496b"],["ชมพูพาสเทล","#ffe6ef","#df83aa","#b62870","#663052"],["ฟ้าพาสเทล","#dff2ff","#78b9dd","#176ea9","#254867"],["ม่วงลาเวนเดอร์","#eee3ff","#a68adc","#6b38a3","#44365e"],["เขียวมิ้นต์","#ddf8e8","#65bfa2","#247e65","#304d41"],["เหลืองครีม","#fff6d3","#e5bd63","#b15d24","#594421"],["แดง–ขาว","#fffafa","#e43339","#c41f28","#52292c"],["ดำ–ทอง","#242127","#d5b45a","#ffe19a","#fff3d8"],["ส้มพีช","#ffe6d7","#f1a26f","#b54327","#65413a"],["รุ้งพาสเทล","#f5e6ff","#b1a7f6","#ab3774","#3a4b6d"],["น้ำเงิน–ขาว","#f0f7ff","#1c63b7","#164f99","#243856"],["เหลือง–ดำ","#ffef88","#272727","#161616","#161616"],["เขียว–ขาว","#f4fff8","#29935f","#176844","#204535"],["น้ำตาลครีม","#f6eadc","#b78c64","#8b532f","#503b2c"],["โรสโกลด์","#f9dfd8","#ce998a","#9b4c5d","#60404b"],["ฟ้า–ชมพู","#e3f4ff","#eb9dc3","#a62e73","#274f7b"],["ม่วง–ชมพู","#f3e2ff","#e492c6","#8b3f9e","#4f3763"],["แดง–ทอง","#9a2635","#e7bb5c","#fff1a8","#fff7df"],["ขาวมินิมอล","#ffffff","#cbcad1","#24242e","#44444f"],["สีสดใส","#fff8a8","#49b9e5","#d5285d","#243d7c"],["แดง–เหลือง ป้ายวันหยุด","#cf1226","#ffd34f","#ffe04b","#ffffff"]];
+["พาสเทลหลากสี","#fff1d8","#b48ce0","#b52f58","#33496b"],["ชมพูพาสเทล","#ffe6ef","#df83aa","#b62870","#663052"],["ฟ้าพาสเทล","#dff2ff","#78b9dd","#176ea9","#254867"],["ม่วงลาเวนเดอร์","#eee3ff","#a68adc","#6b38a3","#44365e"],["เขียวมิ้นต์","#ddf8e8","#65bfa2","#247e65","#304d41"],["เหลืองครีม","#fff6d3","#e5bd63","#b15d24","#594421"],["แดง–ขาว","#fffafa","#e43339","#c41f28","#52292c"],["ดำ–ทอง","#242127","#d5b45a","#ffe19a","#fff3d8"],["ส้มพีช","#ffe6d7","#f1a26f","#b54327","#65413a"],["รุ้งพาสเทล","#f5e6ff","#b1a7f6","#ab3774","#3a4b6d"],["น้ำเงิน–ขาว","#f0f7ff","#1c63b7","#164f99","#243856"],["เหลือง–ดำ","#ffef88","#272727","#161616","#161616"],["เขียว–ขาว","#f4fff8","#29935f","#176844","#204535"],["น้ำตาลครีม","#f6eadc","#b78c64","#8b532f","#503b2c"],["โรสโกลด์","#f9dfd8","#ce998a","#9b4c5d","#60404b"],["ฟ้า–ชมพู","#e3f4ff","#eb9dc3","#a62e73","#274f7b"],["ม่วง–ชมพู","#f3e2ff","#e492c6","#8b3f9e","#4f3763"],["แดง–ทอง","#9a2635","#e7bb5c","#fff1a8","#fff7df"],["ขาวมินิมอล","#ffffff","#cbcad1","#24242e","#44444f"],["สีสดใส","#fff8a8","#49b9e5","#d5285d","#243d7c"],["แดง–เหลือง ป้ายวันหยุด","#cf1226","#ffd34f","#ffe04b","#ffffff"],["เหลือง–ดำ ป้ายร้านเปิด","#ffdf36","#302d21","#191919","#191919"],["แดง–ขาว ป้ายร้านปิด","#d51c35","#fff4e6","#ffffff","#ffffff"]];
 const LAYOUTS = ["ข้อความตรงกลาง","ตัวละครซ้าย ข้อความขวา","ตัวละครขวา ข้อความซ้าย","ตัวละครด้านบน","ตัวละครด้านล่าง","เรียงภาษาจากบนลงล่าง","แบ่งคอลัมน์ซ้าย–ขวา","Grid 2 × 2","Grid 2 × 3","ภาษาหลักใหญ่ ภาษารองเล็ก","แยกกรอบแต่ละภาษา","แยกป้ายภาษาละหนึ่งภาพ"];
 const PRESETS = [["A5",21,14.8],["A4",29.7,21],["A3",42,29.7],["A2",59.4,42],["A1",84.1,59.4],["A0",118.9,84.1],["20 × 30",20,30],["30 × 40",30,40],["40 × 60",40,60],["60 × 40",60,40],["60 × 90",60,90],["90 × 60",90,60],["120 × 80",120,80],["100 × 200",100,200]];
 const SAMPLE_TRANSLATIONS = [
@@ -1142,7 +1162,12 @@ const SAMPLE_TRANSLATIONS = [
 ["ห้องน้ำหญิง","WOMEN'S RESTROOM","အမျိုးသမီးအိမ်သာ","បង្គន់ស្ត្រី"],
 ["ห้ามเข้า","DO NOT ENTER","မဝင်ရ","ហាមចូល"],
 ["วันนี้","TODAY","ယနေ့","ថ្ងៃនេះ"],
-["ขออภัยในความไม่สะดวกนะคะ","SORRY FOR THE INCONVENIENCE","အဆင်မပြေမှုအတွက် တောင်းပန်ပါတယ်","សូមអភ័យទោសចំពោះការរអាក់រអួល"]
+["ขออภัยในความไม่สะดวกนะคะ","SORRY FOR THE INCONVENIENCE","အဆင်မပြေမှုအတွက် တောင်းပန်ပါတယ်","សូមអភ័យទោសចំពោះការរអាក់រអួល"],
+["ร้านเปิด", "OPEN", "ဆိုင်ဖွင့်ထားပါသည်", "ហាងបើក"],
+["ร้านปิด", "CLOSED", "ဆိုင်ပိတ်ထားပါသည်", "ហាងបិទ"],
+["เชิญด้านในค่ะ", "PLEASE COME IN", "အထဲသို့ ဝင်ပါ", "សូមអញ្ជើញចូល"],
+["ขออภัย", "SORRY", "တောင်းပန်ပါတယ်", "សូមអភ័យទោស"],
+["ขอบคุณค่ะ", "THANK YOU", "ကျေးဇူးတင်ပါတယ်", "អរគុណ"]
 ];
 const DICT_CODES = ["th","en","my","km"];
 const $ = id => document.getElementById(id);
@@ -1297,6 +1322,17 @@ function loadTemplate(c,t,go=true){
             theme:"แดง–เหลือง ป้ายวันหยุด",style:"Flat Cartoon",
             layout:LAYOUTS[0],background:"สีพื้น",border:"กรอบโค้งมน",
             character:"ไม่มีตัวละคร",symbol:"",fontScale:130,alignment:"center",
+            customColor:false,customBorder:false,holes:true,flags:false,
+            languageNames:false,stars:false,hearts:false,flowers:false,clouds:false,sparkles:false
+        });
+    }
+    // ป้ายเปิด–ปิดแนวตั้ง ใช้ข้อความขนาดใหญ่และสีตัดกัน
+    if(template.preset==="hangingOpen"||template.preset==="hangingClosed"){
+        Object.assign(state,{
+            theme:template.preset==="hangingOpen"?"เหลือง–ดำ ป้ายร้านเปิด":"แดง–ขาว ป้ายร้านปิด",
+            style:"Minimal Cute",layout:LAYOUTS[0],background:"สีพื้น",border:"กรอบโค้งมน",
+            character:"ไม่มีตัวละคร",symbol:"",fontScale:130,alignment:"center",
+            width:40,height:60,unit:"cm",dpi:300,bleed:0,safe:10,
             customColor:false,customBorder:false,holes:true,flags:false,
             languageNames:false,stars:false,hearts:false,flowers:false,clouds:false,sparkles:false
         });
@@ -1584,13 +1620,14 @@ function panelText(ctx,row,p,theme,scale){
     const flag=state.flags?langInfo(row.code)[2]:"";
     const label=(state.languageNames?langName(row):"");
     let items=[];
-    let base=Math.min(h/(Math.max(actualLines.length,1)*1.42+1),w*.09)*state.fontScale/100;
+    const hangingTheme=["เหลือง–ดำ ป้ายร้านเปิด","แดง–ขาว ป้ายร้านปิด"].includes(theme[0]);
+    let base=Math.min(h/(Math.max(actualLines.length,1)*1.42+1),w*(hangingTheme?.16:.09))*state.fontScale/100;
     const layout=(fontSize)=>{
         let total=0;
         const output=[];
         if(flag||label){const size=fontSize*.66;output.push({size,main:false,pieces:[{text:(flag+" "+label).trim()}],height:size*1.32,flagLabel:true});total+=size*1.32;}
         for(const {l,value} of actualLines){
-            const size=fontSize*(l.main?1.37:theme[0]==="แดง–เหลือง ป้ายวันหยุด"&&l===state.lines[3]?0.58:1);
+            const size=fontSize*(l.main?1.37:hangingTheme?.62:theme[0]==="แดง–เหลือง ป้ายวันหยุด"&&l===state.lines[3]?0.58:1);
             ctx.font=(l.main?"800 ":"600 ")+size+"px "+fontFor(row.code);
             const tokens=tokensFor(value);
             if(tokens.some(t=>t.slot)){
@@ -1606,7 +1643,8 @@ function panelText(ctx,row,p,theme,scale){
                 }
                 if(line.length){output.push({size,main:l.main,pieces:line,height});total+=height;}
             }else{
-                const content=tokens.map(t=>t.text).join("");
+                let content=tokens.map(t=>t.text).join("");
+                if(hangingTheme&&l.main&&row.code==="th"&&/^ร้าน(เปิด|ปิด)$/.test(content)) content=content.replace("ร้าน","ร้าน\n");
                 for(const str of content.split("\n").flatMap(s=>splitText(ctx,s,availableW))){
                     output.push({size,main:l.main,pieces:[{text:str}],height:size*1.43});total+=size*1.43;
                 }
@@ -1757,7 +1795,7 @@ async function renderCanvas(canvas,w,h,rows=displayRows(),guide=false){
     let warning=false;
     rows.forEach((r,i)=>{
         const p=panels[i];
-        const fill=theme[1]==="#242127"||theme[1]==="#9a2635"||theme[0]==="แดง–เหลือง ป้ายวันหยุด"?"#ffffff12":["#ffffffdd","#eef5ffdd","#e9faeddd","#fff0f6dd"][i%4];
+        const fill=theme[1]==="#242127"||theme[1]==="#9a2635"||theme[0]==="แดง–เหลือง ป้ายวันหยุด"||theme[0]==="แดง–ขาว ป้ายร้านปิด"?"#ffffff12":["#ffffffdd","#eef5ffdd","#e9faeddd","#fff0f6dd"][i%4];
         if(rows.length>1||state.layout===LAYOUTS[10]) round(ctx,p.x,p.y,p.w,p.h,scale*12,fill,null);
         warning=panelText(ctx,r,p,theme,scale)||warning;
     });
@@ -1807,6 +1845,7 @@ function buildPrompt(){
         "จัดวาง: "+state.layout+" | ธงชาติ: "+(state.flags?"แสดง":"ไม่แสดง")+" | ชื่อภาษา: "+(state.languageNames?"แสดง":"ไม่แสดง")+" | รูเจาะ: "+(state.holes?"4 มุม":"ไม่แสดง"),
         "สัญลักษณ์: "+(state.symbol||"ไม่มี")+" | ตกแต่ง: "+[state.stars?"ดาว":"",state.hearts?"หัวใจ":"",state.flowers?"ดอกไม้":"",state.clouds?"เมฆ":"",state.sparkles?"ประกาย":""].filter(Boolean).join(", "),
         state.shop?"ชื่อร้าน/สถานที่: "+state.shop:"",state.phone?"โทรศัพท์: "+state.phone:"",state.contact?"ติดต่อ: "+state.contact:"",
+        ["เหลือง–ดำ ป้ายร้านเปิด","แดง–ขาว ป้ายร้านปิด"].includes(state.theme)?"จัดข้อความหลักภาษาไทยเป็นสองบรรทัด ร้าน / เปิด หรือ ร้าน / ปิด ตามข้อความที่ระบุ โดยไม่พิมพ์เครื่องหมายทับ; ข้อความต้อนรับหรือขออภัยด้านบน ข้อความเพิ่มเติมด้านล่าง":"",
         languages,
         state.extra?"เพิ่มเติม: "+state.extra:"",
         Object.keys(state.uploads).some(k=>state.uploads[k])?"ใช้ภาพอัปโหลดที่แนบแยกให้ตรงกับบทบาท (อ้างอิง/ตัวละคร/โลโก้/พื้นหลัง/QR) ห้ามคาดเดา QR Code":"",
@@ -1918,7 +1957,7 @@ function renderTemplates(container,features=false){
     let count=0;
     CATEGORIES.forEach((cat,c)=>cat.items.forEach((t,i)=>{
         const key=c+":"+i;
-        if(features&&!["1:0","4:0","8:0","14:0","6:0","6:4"].includes(key))return;
+        if(features&&!["1:0","4:0","8:0","14:0","6:0","6:4","5:4","5:5"].includes(key))return;
         if(filter!=="all"&&String(c)!==filter)return;
         if(fav&&!favorites.includes(key))return;
         if(q&&!(cat.name+" "+t.name+" "+t.lines.join(" ")).toLowerCase().includes(q))return;
@@ -1932,6 +1971,15 @@ function renderTemplates(container,features=false){
             art.children[0].style.color="#ffffff";
             art.children[2].textContent=t.lines[3];
             art.children[2].style.color="#ffffff";
+        }
+        if(t.preset==="hangingOpen"||t.preset==="hangingClosed"){
+            const open=t.preset==="hangingOpen";
+            art.style.background=open?"#ffdf36":"#d51c35";
+            art.style.borderColor=open?"#302d21":"#fff4e6";
+            art.style.color=open?"#191919":"#ffffff";
+            art.children[0].textContent=t.lines[0];
+            art.children[2].textContent=t.lines[3];
+            art.children[2].style.color=art.style.color;
         }
         const favorite=btn(favorites.includes(key)?"★":"☆",()=>{
             favorites=favorites.includes(key)?favorites.filter(x=>x!==key):[...favorites,key];
